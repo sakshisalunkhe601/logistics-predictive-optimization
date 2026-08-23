@@ -1,0 +1,241 @@
+shipment_id,predicted_delivery_time,risk_level,recommended_action
+SHP01179,82.06104194964058,Normal,Normal scheduling
+SHP00866,253.6557406804289,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00102,186.86986314567508,Normal,Normal scheduling
+SHP00440,112.58741399299848,Normal,Normal scheduling
+SHP00059,102.92831090643028,Normal,Normal scheduling
+SHP01121,126.87930511262167,Normal,Normal scheduling
+SHP00324,145.3260187757228,Normal,Normal scheduling
+SHP00975,104.46551489355879,Normal,Normal scheduling
+SHP00412,133.49796878738738,Normal,Normal scheduling
+SHP00856,153.9413147222909,Normal,Normal scheduling
+SHP00821,89.65655428833438,Normal,Normal scheduling
+SHP00045,358.35976040828314,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00050,118.89197906122267,Normal,Normal scheduling
+SHP00850,326.42014930260365,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00241,287.33306402621685,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00171,84.06935971021365,Normal,Normal scheduling
+SHP00524,152.10230131173725,Normal,Normal scheduling
+SHP00766,114.62743066685199,Normal,Normal scheduling
+SHP00839,110.88596286442638,Normal,Normal scheduling
+SHP00424,80.80819245738216,Normal,Normal scheduling
+SHP00381,105.66777325863781,Normal,Normal scheduling
+SHP00610,89.22287983766867,Normal,Normal scheduling
+SHP00677,357.09870550069934,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00345,150.43084439682264,Normal,Normal scheduling
+SHP00110,267.98129207009794,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00278,173.15104675908253,Normal,Normal scheduling
+SHP00678,114.36242740777425,Normal,Normal scheduling
+SHP00571,91.39733464121105,Normal,Normal scheduling
+SHP00359,190.68482838407454,Normal,Normal scheduling
+SHP00599,182.3175747494401,Normal,Normal scheduling
+SHP00391,105.8098445647874,Normal,Normal scheduling
+SHP00894,92.93747570789536,Normal,Normal scheduling
+SHP00693,100.80180446392208,Normal,Normal scheduling
+SHP00728,125.96747714346448,Normal,Normal scheduling
+SHP00363,98.49747244028612,Normal,Normal scheduling
+SHP00597,85.03833946626176,Normal,Normal scheduling
+SHP00428,173.77972515224621,Normal,Normal scheduling
+SHP00071,165.98422517444152,Normal,Normal scheduling
+SHP00322,148.0978123707323,Normal,Normal scheduling
+SHP00653,80.84698349118952,Normal,Normal scheduling
+SHP01066,188.19404919979382,Normal,Normal scheduling
+SHP00108,84.69539171816069,Normal,Normal scheduling
+SHP01109,280.24471113241805,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00356,167.25250971020756,Normal,Normal scheduling
+SHP00951,124.51846874280525,Normal,Normal scheduling
+SHP00343,291.0765177512206,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00355,150.8413338735719,Normal,Normal scheduling
+SHP00024,230.50353221584066,Normal,Normal scheduling
+SHP00044,110.35925698213492,Normal,Normal scheduling
+SHP00244,214.54895124803693,Normal,Normal scheduling
+SHP00738,97.84973581434248,Normal,Normal scheduling
+SHP01136,131.88833903653,Normal,Normal scheduling
+SHP00368,103.95292457936158,Normal,Normal scheduling
+SHP00164,110.2371202348205,Normal,Normal scheduling
+SHP01116,145.73509899516404,Normal,Normal scheduling
+SHP00333,112.65737583679399,Normal,Normal scheduling
+SHP00989,75.82988545683864,Normal,Normal scheduling
+SHP01173,137.69607542699686,Normal,Normal scheduling
+SHP01002,187.20767486905595,Normal,Normal scheduling
+SHP00378,92.58526925818349,Normal,Normal scheduling
+SHP00310,86.31937360433673,Normal,Normal scheduling
+SHP00156,146.51149724378902,Normal,Normal scheduling
+SHP00211,86.36102575316548,Normal,Normal scheduling
+SHP00087,110.11795900139546,Normal,Normal scheduling
+SHP00169,104.7061454040536,Normal,Normal scheduling
+SHP00995,216.2364545439218,Normal,Normal scheduling
+SHP00052,89.3740183374423,Normal,Normal scheduling
+SHP00439,128.9114273883946,Normal,Normal scheduling
+SHP00550,79.44648745804601,Normal,Normal scheduling
+SHP00491,170.5883063568931,Normal,Normal scheduling
+SHP00426,236.60939302157436,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00136,116.78623133355545,Normal,Normal scheduling
+SHP01192,119.08263410135116,Normal,Normal scheduling
+SHP00055,166.39113295789394,Normal,Normal scheduling
+SHP00079,122.64834797512333,Normal,Normal scheduling
+SHP00431,285.94124300294067,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00185,155.39119105565135,Normal,Normal scheduling
+SHP00057,140.27101978002622,Normal,Normal scheduling
+SHP00943,76.95533375822049,Normal,Normal scheduling
+SHP00851,138.66371944983666,Normal,Normal scheduling
+SHP01164,77.617998251053,Normal,Normal scheduling
+SHP00219,209.84361281195368,Normal,Normal scheduling
+SHP00845,84.17128427249872,Normal,Normal scheduling
+SHP00114,93.14636107852999,Normal,Normal scheduling
+SHP00549,76.43178728776033,Normal,Normal scheduling
+SHP01019,152.1979432899965,Normal,Normal scheduling
+SHP01073,94.45392739889084,Normal,Normal scheduling
+SHP00175,134.24671440013174,Normal,Normal scheduling
+SHP01023,365.26678003638403,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00616,91.71437423737717,Normal,Normal scheduling
+SHP00514,104.76638297283556,Normal,Normal scheduling
+SHP00462,107.24997354867484,Normal,Normal scheduling
+SHP00287,109.0544224537119,Normal,Normal scheduling
+SHP00382,156.9781081801502,Normal,Normal scheduling
+SHP01008,126.66362127140154,Normal,Normal scheduling
+SHP00671,125.63800161264096,Normal,Normal scheduling
+SHP00535,71.44941189475597,Normal,Normal scheduling
+SHP00910,85.8941324269444,Normal,Normal scheduling
+SHP00293,279.5864033562618,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00124,110.29022835977834,Normal,Normal scheduling
+SHP00583,85.46591333952061,Normal,Normal scheduling
+SHP00141,115.62973555010595,Normal,Normal scheduling
+SHP00736,170.1276544285381,Normal,Normal scheduling
+SHP00082,91.34451346259408,Normal,Normal scheduling
+SHP00882,132.0584269621075,Normal,Normal scheduling
+SHP00740,85.4660267366605,Normal,Normal scheduling
+SHP01102,84.95812498134595,Normal,Normal scheduling
+SHP00909,88.09446058606031,Normal,Normal scheduling
+SHP01167,264.4922244454288,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00937,337.2352527527325,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00372,64.38770680899879,Normal,Normal scheduling
+SHP00890,125.29009184283045,Normal,Normal scheduling
+SHP00157,109.74563647001168,Normal,Normal scheduling
+SHP00992,207.60032064299457,Normal,Normal scheduling
+SHP00622,199.07169986446365,Normal,Normal scheduling
+SHP01038,111.63537889723726,Normal,Normal scheduling
+SHP00245,163.05735900298035,Normal,Normal scheduling
+SHP00159,158.23669053260386,Normal,Normal scheduling
+SHP00746,175.4587219891577,Normal,Normal scheduling
+SHP00193,112.99610207289133,Normal,Normal scheduling
+SHP00534,134.86089652617414,Normal,Normal scheduling
+SHP00904,107.55996697860543,Normal,Normal scheduling
+SHP01004,105.78154548001272,Normal,Normal scheduling
+SHP01070,79.65115642248855,Normal,Normal scheduling
+SHP00414,284.43313440820987,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP01187,99.63026839897745,Normal,Normal scheduling
+SHP00328,166.53353681533656,Normal,Normal scheduling
+SHP00129,74.30877772397295,Normal,Normal scheduling
+SHP00695,178.3063603768103,Normal,Normal scheduling
+SHP00631,254.65305311322817,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00275,131.71341986991038,Normal,Normal scheduling
+SHP01148,150.42711543614962,Normal,Normal scheduling
+SHP00309,93.21729420358216,Normal,Normal scheduling
+SHP00234,100.81132603345267,Normal,Normal scheduling
+SHP01048,94.52926833700917,Normal,Normal scheduling
+SHP00623,118.12811750572487,Normal,Normal scheduling
+SHP00644,115.90177172512635,Normal,Normal scheduling
+SHP00479,91.87098994872174,Normal,Normal scheduling
+SHP00472,140.663960340498,Normal,Normal scheduling
+SHP00926,113.71728631323874,Normal,Normal scheduling
+SHP01098,362.10769823216106,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00627,141.99748646328624,Normal,Normal scheduling
+SHP00395,117.16199007293325,Normal,Normal scheduling
+SHP00637,159.12324548230185,Normal,Normal scheduling
+SHP00768,126.36969621899516,Normal,Normal scheduling
+SHP00533,149.35087164944073,Normal,Normal scheduling
+SHP00718,115.8023109806149,Normal,Normal scheduling
+SHP00667,383.1573878445892,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00598,111.43452499356574,Normal,Normal scheduling
+SHP00482,104.78685694793636,Normal,Normal scheduling
+SHP01103,99.06820591296292,Normal,Normal scheduling
+SHP00315,105.3302959716035,Normal,Normal scheduling
+SHP00729,89.44329280065362,Normal,Normal scheduling
+SHP00210,123.02547484944014,Normal,Normal scheduling
+SHP00934,117.6639976008169,Normal,Normal scheduling
+SHP00434,174.47629167523547,Normal,Normal scheduling
+SHP00329,141.7346402386408,Normal,Normal scheduling
+SHP00261,142.39933180182288,Normal,Normal scheduling
+SHP01117,133.45085029442868,Normal,Normal scheduling
+SHP00307,110.85477673370404,Normal,Normal scheduling
+SHP01067,112.28987963278026,Normal,Normal scheduling
+SHP00928,183.98156957476078,Normal,Normal scheduling
+SHP01025,158.61894984736216,Normal,Normal scheduling
+SHP00271,85.05847916312524,Normal,Normal scheduling
+SHP00291,348.24947871599716,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00813,187.37679838442727,Normal,Normal scheduling
+SHP00097,125.6234267309694,Normal,Normal scheduling
+SHP00888,75.95283522201031,Normal,Normal scheduling
+SHP00819,156.41579743978394,Normal,Normal scheduling
+SHP00032,288.4266037308762,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00763,103.81392513460219,Normal,Normal scheduling
+SHP00954,92.4399149182853,Normal,Normal scheduling
+SHP00320,216.19756169809102,Normal,Normal scheduling
+SHP00299,96.0309957552549,Normal,Normal scheduling
+SHP00200,84.7854842255177,Normal,Normal scheduling
+SHP00561,96.23026131031757,Normal,Normal scheduling
+SHP00179,203.65012033987256,Normal,Normal scheduling
+SHP01132,91.60855464828404,Normal,Normal scheduling
+SHP00089,111.1936259545958,Normal,Normal scheduling
+SHP00788,119.64310251031917,Normal,Normal scheduling
+SHP00725,130.9201728211412,Normal,Normal scheduling
+SHP00827,123.66019356895244,Normal,Normal scheduling
+SHP00209,83.2493878874903,Normal,Normal scheduling
+SHP01040,120.44875381519098,Normal,Normal scheduling
+SHP00297,273.2491280930921,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00998,144.08686486449753,Normal,Normal scheduling
+SHP00498,147.41356904782583,Normal,Normal scheduling
+SHP00835,184.88941103049513,Normal,Normal scheduling
+SHP00430,158.92755282994818,Normal,Normal scheduling
+SHP00507,99.07013489376135,Normal,Normal scheduling
+SHP00831,132.26119732358575,Normal,Normal scheduling
+SHP00694,101.53911651906654,Normal,Normal scheduling
+SHP00011,141.99969034940443,Normal,Normal scheduling
+SHP00848,116.59238281525172,Normal,Normal scheduling
+SHP00463,216.53355088476172,Normal,Normal scheduling
+SHP00199,107.2325130564111,Normal,Normal scheduling
+SHP00060,157.0299886180482,Normal,Normal scheduling
+SHP00907,185.75411822316033,Normal,Normal scheduling
+SHP00997,182.59875655107248,Normal,Normal scheduling
+SHP00276,114.7987811943555,Normal,Normal scheduling
+SHP00809,105.81393867378888,Normal,Normal scheduling
+SHP00908,110.05656882495916,Normal,Normal scheduling
+SHP00658,94.80329496551471,Normal,Normal scheduling
+SHP00957,128.55402277515765,Normal,Normal scheduling
+SHP00886,97.77843478687129,Normal,Normal scheduling
+SHP00221,107.1305869615142,Normal,Normal scheduling
+SHP00789,188.3971791810137,Normal,Normal scheduling
+SHP00712,195.7994906964833,Normal,Normal scheduling
+SHP00714,361.6060897799048,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP01113,114.83669462337409,Normal,Normal scheduling
+SHP01191,107.69923227278073,Normal,Normal scheduling
+SHP00790,109.07856661768052,Normal,Normal scheduling
+SHP00416,92.80834589301482,Normal,Normal scheduling
+SHP00899,101.58133053270093,Normal,Normal scheduling
+SHP00935,115.52840598961967,Normal,Normal scheduling
+SHP00266,135.9121882304653,Normal,Normal scheduling
+SHP00632,195.0464877442413,Normal,Normal scheduling
+SHP00248,169.0395638971159,Normal,Normal scheduling
+SHP00683,113.26885386211924,Normal,Normal scheduling
+SHP00559,131.55749005207036,Normal,Normal scheduling
+SHP01137,96.97805863857096,Normal,Normal scheduling
+SHP00968,141.1956976526393,Normal,Normal scheduling
+SHP01005,231.0220802447608,Normal,Normal scheduling
+SHP00985,84.52523830737066,Normal,Normal scheduling
+SHP00295,118.87515264476272,Normal,Normal scheduling
+SHP00520,221.5503567951298,Normal,Normal scheduling
+SHP00771,107.70535167960952,Normal,Normal scheduling
+SHP00084,75.134825522312,Normal,Normal scheduling
+SHP00232,103.72847117212963,Normal,Normal scheduling
+SHP00621,153.52926781711028,Normal,Normal scheduling
+SHP00334,137.7976946977306,Normal,Normal scheduling
+SHP00130,176.16452959531068,Normal,Normal scheduling
+SHP01012,119.95965914598135,Normal,Normal scheduling
+SHP00645,160.14136468738104,Normal,Normal scheduling
+SHP00974,299.4921924617822,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00383,171.7009491200339,Normal,Normal scheduling
+SHP00868,182.3302058314132,Normal,Normal scheduling
+SHP00543,171.89540019347606,Normal,Normal scheduling
+SHP01194,405.03932541735486,High Risk,Review route sequence; reduce number of stops if possible; allocate experienced driver; consider additional vehicle capacity; schedule earlier departure; prioritize route monitoring
+SHP00875,131.39939910367247,Normal,Normal scheduling
